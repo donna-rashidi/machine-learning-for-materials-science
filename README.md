@@ -23,10 +23,10 @@ The repository is organized into the following learning modules:
 
 | No. | Topic                                  |     Status     |
 | :-: | -------------------------------------- | :------------: |
-| 01  | Data Exploration & Feature Engineering |  ✅ Completed  |
+| 01  | Data Exploration & Feature Engineering | ✅ Completed   |
 | 02  | Linear Regression                      | ✅ Completed   |
 | 03  | Ridge & Lasso Regression               | ✅ Completed   |
-| 04  | Random Forest                          | 🔄 In Progress |
+| 04  | Random Forest                          | ✅ Completed   |
 | 05  | XGBoost & Hyperparameter Optimization  | 🔄 In Progress |
 | 06  | Support Vector Regression (SVR) & KNN  |   ⏳ Planned   |
 | 07  | LightGBM & CatBoost                    |   ⏳ Planned   |
